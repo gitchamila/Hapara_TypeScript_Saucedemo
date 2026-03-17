@@ -1,0 +1,19 @@
+node_modules/
+dist/
+reports/
+.env
+*.js.map
+*.d.ts
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+test-results/
+playwright-report/
