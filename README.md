@@ -2,8 +2,6 @@
 
 Automated end-to-end BDD tests for [SauceDemo](https://www.saucedemo.com) using **TypeScript**, **Playwright**, **Cucumber** (Gherkin), and the **Page Object Model** pattern.
 
-Rebuilt from the [Python reference project](https://github.com/gitchamila/Enable_Automation_Assessment) with improved architecture, type safety, and scalability.
-
 ## Test Scenarios
 
 **Login:** Verify successful login with valid credentials.
